@@ -1,5 +1,0 @@
-hello, 
-"Practice file for git repo"
-First time writing a file inside nano too.
-feels diff than noraml text editors
-This is me adding another line for testing the version control
