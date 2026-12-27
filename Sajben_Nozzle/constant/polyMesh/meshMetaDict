@@ -1,0 +1,62 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  13
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    format      ascii;
+    class       dictionary;
+    location    "constant/polyMesh";
+    object      meshMetaDict;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+surfaceFile     "Sajben_Fluid_Geometry.fms";
+
+surfaceMeta
+{
+    nPoints         1703;
+    nFacets         3402;
+    nPatches        5;
+    nFeatureEdges   30;
+    patches
+    {
+        patch_1_0
+        {
+            type            empty;
+            nFacets         2;
+        }
+        patch_2_0
+        {
+            type            empty;
+            nFacets         2;
+        }
+        patch_3_5
+        {
+            type            empty;
+            nFacets         3358;
+        }
+        patch_4_0
+        {
+            type            empty;
+            nFacets         20;
+        }
+        patch_4_6
+        {
+            type            empty;
+            nFacets         20;
+        }
+    }
+    pointSubsets
+    {
+    }
+    facetSubsets
+    {
+    }
+    featureEdgeSubsets
+    {
+    }
+}
